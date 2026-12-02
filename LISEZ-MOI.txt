@@ -1,0 +1,17 @@
+CARNET D’APPELS — guide rapide
+
+L’application est composée de index.html, manifest.webmanifest, sw.js et icon.svg. Gardez ces fichiers ensemble à la racine du site.
+
+MISE EN LIGNE AVEC GITHUB PAGES
+1. Dans le dépôt GitHub, ouvrez Settings > Pages.
+2. Choisissez « Deploy from a branch », branche « main », dossier « / (root) », puis enregistrez.
+3. Après publication, ouvrez https://eliekonan30-creator.github.io/Carnet-d-appels-/ . L’adresse HTTPS est nécessaire pour l’installation et le mode hors ligne.
+
+INSTALLATION
+- Android : ouvrez le site dans Chrome, menu ⋮ puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».
+- iPhone : ouvrez le site dans Safari, bouton Partager puis « Sur l’écran d’accueil ».
+
+DONNÉES ET SAUVEGARDES
+Les appels sont enregistrés dans le navigateur de cet appareil. Ils ne sont pas envoyés sur Internet. Une autre adresse ou un autre navigateur aura un carnet distinct. Utilisez « Exporter la sauvegarde » pour télécharger une copie JSON et « Importer une sauvegarde » pour la restaurer. Effacer les données du navigateur efface le carnet.
+
+Pour le test local, utilisez un serveur HTTP (pas une ouverture directe en file://), car les service workers nécessitent HTTPS ou localhost.

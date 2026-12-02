@@ -1,0 +1,19 @@
+{
+  "name": "Carnet d’appels",
+  "short_name": "Appels",
+  "description": "Un carnet simple pour noter vos appels et suivre les rappels.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f3",
+  "theme_color": "#0e6b5c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
